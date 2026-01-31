@@ -1,0 +1,2 @@
+# zerodha-clone
+stocking platform
